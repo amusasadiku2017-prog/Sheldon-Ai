@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sheldon AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <div class="sidebar">
+    <div class="logo">🤖 SHELDON AI</div>
+    <button type="button" id="new-chat-btn">+ New Chat</button>
+    <div class="history-title">Recent</div>
+    <div class="history">
+      <div class="hist-item">JAMB Quiz Maths</div>
+      <div class="hist-item">How to cook Jollof Rice</div>
+      <div class="hist-item">Explain Mechatronics</div>
+    </div>
+    <div class="user-box">You • Student</div>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <span>Sheldon AI</span>
+      <span class="dot">● Online</span>
+    </div>
+
+    <div id="chat-box">
+      <div class="msg bot">
+        <div class="avatar">S</div>
+        <div class="bubble">Hello. I am <b>Sheldon AI</b>. Ask me anything — learn a subject, start JAMB / WAEC / GCE / NECO quiz, cook, or build a project. What do you want to do today?</div>
+      </div>
+    </div>
+
+    <div class="quick">
+      <button type="button" class="quick-btn" data-text="Start JAMB Quiz Maths">JAMB Quiz</button>
+      <button type="button" class="quick-btn" data-text="How to cook Jollof Rice">Cooking</button>
+      <button type="button" class="quick-btn" data-text="Explain Mechatronics">Mechatronics</button>
+      <button type="button" class="quick-btn" data-text="I am sad">I need support</button>
+    </div>
+
+    <div class="input-area">
+      <textarea id="user-input" rows="1" placeholder="Message Sheldon..."></textarea>
+      <button type="button" id="send-btn">↑</button>
+    </div>
+    <div class="hint">Sheldon can make mistakes. Check important info. Press Enter to send.</div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+  </html>
